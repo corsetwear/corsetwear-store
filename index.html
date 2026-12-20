@@ -1,127 +1,109 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090909">
-  <title>CORSETWEAR | Luxury Corsets & Waistwear</title>
-  <meta name="description" content="Discover beautifully crafted corsets at CORSETWEAR. Explore overbust, underbust and statement styles with worldwide order enquiries via WhatsApp.">
-  <meta property="og:title" content="CORSETWEAR | Luxury Corsets">
-  <meta property="og:description" content="A confident fit. A timeless statement. Explore the CORSETWEAR collection.">
-  <meta property="og:type" content="website">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <style>
-    :root{--bg:#090909;--panel:#121212;--panel2:#181715;--gold:#c9a45c;--gold2:#e5ca8d;--cream:#f3eee4;--muted:#aaa39a;--line:rgba(201,164,92,.25)}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}
-    .announcement{background:var(--gold);color:#100e0a;text-align:center;padding:9px 14px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
-    header{position:sticky;top:0;z-index:20;background:rgba(9,9,9,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-    .nav{max-width:1200px;margin:auto;padding:17px 5%;display:flex;align-items:center;justify-content:space-between;gap:22px}
-    .logo{font-family:"Cormorant Garamond",serif;font-size:31px;letter-spacing:.19em;color:var(--gold2);font-weight:600;white-space:nowrap}
-    .navlinks{display:flex;gap:27px;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#ddd}.navlinks a:hover{color:var(--gold2)}
-    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--gold);color:#100e0a;padding:13px 20px;border:1px solid var(--gold);font-size:11px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;transition:.2s;cursor:pointer}
-    .nav-cta:hover,.btn:hover{background:transparent;color:var(--gold2)}
-    .menu{display:none;background:none;border:1px solid var(--line);color:var(--gold2);padding:8px 12px}
-    .hero{min-height:590px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;max-width:1200px;margin:auto;padding:65px 5%;gap:45px}
-    .eyebrow{color:var(--gold);font-size:11px;letter-spacing:.25em;text-transform:uppercase;font-weight:700}
-    h1,h2,h3{font-family:"Cormorant Garamond",serif;font-weight:500}h1{font-size:clamp(54px,7vw,91px);line-height:.92;margin:20px 0}h1 em{color:var(--gold2);font-style:normal}
-    .hero p{max-width:470px;color:var(--muted);line-height:1.9;font-size:14px;margin:22px 0 30px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
-    .btn-outline{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);padding:13px 20px;color:var(--cream);font-size:11px;letter-spacing:.13em;text-transform:uppercase}
-    .hero-art{height:470px;position:relative;background:linear-gradient(145deg,#25211a,#0c0b09 65%);border:1px solid var(--line);overflow:hidden;display:flex;align-items:center;justify-content:center}
-    .hero-art:before{content:"";position:absolute;width:330px;height:390px;border:1px solid rgba(229,202,141,.3);transform:rotate(12deg)}
-    .hero-art img{width:100%;height:100%;object-fit:cover;position:relative;z-index:1;opacity:.86}
-    .hero-stamp{position:absolute;z-index:2;right:18px;bottom:18px;background:rgba(9,9,9,.86);border:1px solid var(--line);padding:14px 18px;color:var(--gold2);font-family:"Cormorant Garamond",serif;font-size:21px}
-    .trust{border-top:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);max-width:1200px;margin:auto;padding:23px 5%;text-align:center;gap:12px}
-    .trust strong{display:block;color:var(--gold2);font-size:11px;letter-spacing:.13em;text-transform:uppercase}.trust span{display:block;color:var(--muted);font-size:11px;margin-top:6px}
-    section{max-width:1200px;margin:auto;padding:85px 5%}.section-head{text-align:center;margin-bottom:38px}.section-head h2{font-size:clamp(39px,5vw,58px);margin:8px 0}.section-head p{color:var(--muted);font-size:13px;line-height:1.8}
-    .products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:25px}
-    .product{background:var(--panel);border:1px solid var(--line);overflow:hidden}.product-photo{height:390px;background:#1b1915;position:relative;overflow:hidden}
-    .product-photo img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.product:hover .product-photo img{transform:scale(1.04)}
-    .product-tag{position:absolute;top:15px;left:15px;background:var(--gold);color:#100e0a;padding:7px 10px;font-size:9px;letter-spacing:.15em;text-transform:uppercase;font-weight:700}
-    .product-info{padding:22px}.product-info h3{font-size:29px;margin:0 0 7px}.product-info p{color:var(--muted);font-size:12px;line-height:1.7;min-height:40px}.product-bottom{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:18px}.price{color:var(--gold2);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
-    .small-btn{background:none;border:1px solid var(--gold);color:var(--gold2);padding:10px 13px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}.small-btn:hover{background:var(--gold);color:#111}
-    .categories{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.category{min-height:190px;background:linear-gradient(145deg,#242018,#111);border:1px solid var(--line);padding:25px;display:flex;flex-direction:column;justify-content:flex-end}.category span{color:var(--gold);font-size:10px;letter-spacing:.18em;text-transform:uppercase}.category h3{font-size:30px;margin:8px 0 0}
-    .story{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:none}.story-inner{max-width:1100px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center;padding:75px 5%}.story h2{font-size:54px;margin:10px 0}.story p{color:var(--muted);font-size:13px;line-height:2}
-    .size-panel{border:1px solid var(--line);background:var(--panel);padding:30px;text-align:center}.sizes{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin:20px 0}.sizes span{border:1px solid var(--line);padding:10px 13px;color:var(--gold2);font-size:12px}
-    .contact{background:linear-gradient(135deg,#1b1710,#0d0c0a);border:1px solid var(--line);text-align:center;padding:48px 22px}.contact h2{font-size:48px;margin:10px}.contact p{color:var(--muted);font-size:13px;line-height:1.8}
-    footer{border-top:1px solid var(--line);padding:35px 5%;text-align:center;color:var(--muted);font-size:11px;line-height:2}.footer-logo{font-family:"Cormorant Garamond",serif;color:var(--gold2);font-size:25px;letter-spacing:.18em}
-    .wa{position:fixed;right:20px;bottom:20px;z-index:30;background:#1fae63;color:white;padding:14px 18px;border-radius:30px;font-size:12px;font-weight:700;box-shadow:0 8px 30px #0008}
-    @media(max-width:760px){.nav{padding:13px 5%}.navlinks{display:none;position:absolute;top:65px;left:0;right:0;background:#0d0d0d;padding:20px 5%;flex-direction:column;gap:18px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.nav-cta{display:none}.menu{display:block}.hero{grid-template-columns:1fr;padding-top:48px;gap:28px}.hero-art{height:350px}.trust{grid-template-columns:1fr;padding:20px 5%}.products{grid-template-columns:1fr}.product-photo{height:360px}.categories{grid-template-columns:1fr}.category{min-height:145px}.story-inner{grid-template-columns:1fr;gap:15px}.story h2{font-size:43px}section{padding:65px 5%}.contact h2{font-size:39px}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090909">
+<title>CORSETWEAR | Luxury Corsets & Waistwear</title>
+<meta name="description" content="Discover beautifully crafted corsets at CORSETWEAR. Worldwide order enquiries and inclusive sizes from 3XS to 7XL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#090909;--panel:#121212;--gold:#c9a45c;--gold2:#e5ca8d;--cream:#f3eee4;--muted:#aaa39a;--line:rgba(201,164,92,.25)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}
+.announcement{background:var(--gold);color:#100e0a;text-align:center;padding:9px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+header{position:sticky;top:0;z-index:20;background:#090909f2;border-bottom:1px solid var(--line)}
+.nav{max-width:1200px;margin:auto;padding:17px 5%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo,.footer-logo{font:600 30px "Cormorant Garamond",serif;letter-spacing:.19em;color:var(--gold2)}
+.navlinks{display:flex;gap:25px;font-size:11px;letter-spacing:.12em;text-transform:uppercase}.navlinks a:hover{color:var(--gold2)}
+.btn,.btn-outline,.small-btn{display:inline-flex;align-items:center;justify-content:center;cursor:pointer;text-transform:uppercase;letter-spacing:.1em;font-size:11px;font-weight:700;padding:13px 18px}
+.btn{background:var(--gold);color:#100e0a;border:1px solid var(--gold)}.btn:hover{background:transparent;color:var(--gold2)}
+.btn-outline,.small-btn{background:transparent;border:1px solid var(--line);color:var(--gold2)}.small-btn{padding:9px 12px;font-size:10px}
+.menu{display:none;background:none;color:var(--gold2);border:1px solid var(--line);padding:8px}
+.hero{max-width:1200px;margin:auto;padding:65px 5%;min-height:570px;display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.eyebrow{color:var(--gold);font-size:11px;letter-spacing:.23em;text-transform:uppercase;font-weight:700}
+h1,h2,h3{font-family:"Cormorant Garamond",serif;font-weight:500}h1{font-size:clamp(54px,7vw,90px);line-height:.92;margin:20px 0}h1 em{color:var(--gold2);font-style:normal}
+.hero p{color:var(--muted);font-size:14px;line-height:1.9;max-width:470px;margin:22px 0 28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero-art{height:450px;background:linear-gradient(145deg,#282219,#0c0b09);border:1px solid var(--line);position:relative;overflow:hidden}
+.hero-art img{width:100%;height:100%;object-fit:cover}.hero-stamp{position:absolute;right:16px;bottom:16px;background:#090909dd;border:1px solid var(--line);padding:13px;color:var(--gold2);font:22px "Cormorant Garamond",serif}
+.trust{max-width:1200px;margin:auto;padding:23px 5%;border-block:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);text-align:center;gap:15px}
+.trust strong{display:block;color:var(--gold2);font-size:11px;letter-spacing:.12em;text-transform:uppercase}.trust span{display:block;color:var(--muted);font-size:11px;margin-top:6px}
+section{max-width:1200px;margin:auto;padding:78px 5%}.section-head{text-align:center;margin-bottom:35px}.section-head h2{font-size:clamp(40px,5vw,58px);margin:8px 0}.section-head p{color:var(--muted);font-size:13px;line-height:1.8}
+.products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.product{background:var(--panel);border:1px solid var(--line);overflow:hidden}
+.product-photo{height:390px;background:#1b1915;position:relative}.product-photo img{width:100%;height:100%;object-fit:cover}
+.product-tag{position:absolute;top:14px;left:14px;background:var(--gold);color:#100e0a;padding:7px 10px;font-size:9px;letter-spacing:.13em;text-transform:uppercase}
+.product-info{padding:21px}.product-info h3{font-size:29px;margin:0 0 8px}.product-info p{color:var(--muted);font-size:12px;line-height:1.7;min-height:40px}
+.product-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:17px}.price{color:var(--gold2);font-size:12px;text-transform:uppercase}
+.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.category{min-height:170px;background:linear-gradient(145deg,#242018,#111);border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;justify-content:flex-end}.category span{color:var(--gold);font-size:10px;letter-spacing:.15em;text-transform:uppercase}.category h3{font-size:29px;margin:8px 0 0}
+.story{max-width:none;background:var(--panel);border-block:1px solid var(--line)}.story-inner{max-width:1100px;margin:auto;padding:70px 5%;display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.story h2{font-size:52px;margin:10px 0}.story p{color:var(--muted);font-size:13px;line-height:2}
+.size-panel,.contact{border:1px solid var(--line);background:var(--panel);padding:30px;text-align:center}.sizes{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin:20px 0}.sizes span{border:1px solid var(--line);padding:10px 13px;color:var(--gold2);font-size:12px}
+.contact{background:linear-gradient(135deg,#1b1710,#0d0c0a);padding:45px 20px}.contact h2{font-size:46px;margin:10px}.contact p{color:var(--muted);font-size:13px;line-height:1.8}
+footer{border-top:1px solid var(--line);padding:32px 5%;text-align:center;color:var(--muted);font-size:11px;line-height:2}.footer-logo{font-size:25px}
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;background:#1fae63;color:white;padding:13px 17px;border-radius:30px;font-size:12px;font-weight:700}
+.admin-link{display:block;text-align:center;color:#777;padding:18px;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.admin-panel{display:none;max-width:850px;margin:15px auto 55px;padding:24px;background:var(--panel);border:1px solid var(--line)}
+.admin-panel h2{font-size:34px;margin:0 0 12px}.admin-panel label{display:block;color:var(--gold2);font-size:10px;letter-spacing:.1em;margin-top:10px}
+.admin-panel input,.admin-panel textarea{width:100%;padding:12px;background:#080808;border:1px solid var(--line);color:var(--cream);margin-top:6px}
+.admin-panel textarea{min-height:75px}.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.admin-status{font-size:12px;color:var(--muted);margin:12px 0}.admin-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.admin-row{display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid var(--line);padding:12px 0;font-size:13px}
+@media(max-width:760px){.nav{padding:13px 5%}.navlinks{display:none;position:absolute;top:60px;left:0;right:0;background:#090909;padding:20px 5%;flex-direction:column}.navlinks.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{grid-template-columns:1fr;padding-top:45px;gap:25px}.hero-art{height:340px}.trust{grid-template-columns:1fr}.products{grid-template-columns:1fr}.product-photo{height:350px}.categories{grid-template-columns:1fr}.category{min-height:135px}.story-inner{grid-template-columns:1fr;gap:12px}.story h2{font-size:43px}section{padding:60px 5%}.contact h2{font-size:38px}.admin-grid{grid-template-columns:1fr}.admin-row{align-items:flex-start;flex-direction:column}}
+</style>
 </head>
 <body>
-  <div class="announcement">Worldwide order enquiries · Sizes from 3XS to 7XL</div>
-  <header>
-    <nav class="nav">
-      <a class="logo" href="#">CORSETWEAR</a>
-      <div class="navlinks" id="navlinks"><a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#size-guide">Size Guide</a><a href="#about">Our Story</a><a href="#contact">Contact</a></div>
-      <a class="nav-cta" href="#shop">Explore Collection</a>
-      <button class="menu" aria-label="Open menu" onclick="document.getElementById('navlinks').classList.toggle('open')">Menu</button>
-    </nav>
-  </header>
-
-  <main>
-    <div class="hero">
-      <div>
-        <div class="eyebrow">Confidence, beautifully shaped</div>
-        <h1>Define your<br><em>own silhouette.</em></h1>
-        <p>Discover statement corsets designed to make every moment feel extraordinary. Explore timeless shapes, distinctive details and styles made to express you.</p>
-        <div class="hero-actions"><a class="btn" href="#shop">Shop the collection</a><a class="btn-outline" href="#about">Discover Corsetwear</a></div>
-      </div>
-      <div class="hero-art">
-        <img src="m44c_2.jpg" alt="Featured CORSETWEAR corset" onerror="this.style.display='none'">
-        <div class="hero-stamp">The art of the corset</div>
-      </div>
-    </div>
-
-    <div class="trust">
-      <div><strong>Made to make a statement</strong><span>Distinctive styles and details</span></div>
-      <div><strong>Inclusive size range</strong><span>From 3XS to 7XL</span></div>
-      <div><strong>Personal order support</strong><span>Talk to us before you order</span></div>
-    </div>
-
-    <section id="shop">
-      <div class="section-head"><div class="eyebrow">The edit</div><h2>Featured Corsets</h2><p>Find a style that feels unmistakably yours.</p></div>
-      <div class="products">
-        <article class="product">
-          <div class="product-photo"><span class="product-tag">Featured style</span><img src="m44c_2.jpg" alt="M44C White Overbust Corset" onerror="this.src='m44c_1.jpg'"></div>
-          <div class="product-info"><h3>M44C · White Overbust</h3><p>A clean, elegant overbust style with a timeless look. Ask us about availability, measurements and colour options.</p><div class="product-bottom"><span class="price">Price on enquiry</span><button class="small-btn" onclick="order('M44C White Overbust Corset')">Enquire to order</button></div></div>
-        </article>
-        <article class="product">
-          <div class="product-photo"><span class="product-tag">Statement style</span><img src="c104l_2.jpg" alt="C104L Gold Spiked Overbust Corset" onerror="this.src='c104l_1.jpg'"></div>
-          <div class="product-info"><h3>C104L · Gold Spiked</h3><p>A bold statement corset with striking details. Contact us for current availability, sizing and order details.</p><div class="product-bottom"><span class="price">Price on enquiry</span><button class="small-btn" onclick="order('C104L Gold Spiked Overbust Corset')">Enquire to order</button></div></div>
-        </article>
-      </div>
-    </section>
-
-    <section id="collections">
-      <div class="section-head"><div class="eyebrow">Find your look</div><h2>Explore the Collections</h2><p>Discover a world of shapes, textures and statement-making styles.</p></div>
-      <div class="categories">
-        <a class="category" href="#shop"><span>01 / Shape</span><h3>Overbust Corsets</h3></a>
-        <a class="category" href="#shop"><span>02 / Style</span><h3>Underbust Corsets</h3></a>
-        <a class="category" href="#shop"><span>03 / Statement</span><h3>Fashion & Special Styles</h3></a>
-      </div>
-    </section>
-
-    <div class="story" id="about"><div class="story-inner">
-      <div><div class="eyebrow">The Corsetwear point of view</div><h2>Wear your confidence.</h2></div>
-      <div><p>CORSETWEAR is all about expressive style, thoughtful details and finding a corset that feels right for you. We welcome enquiries from customers around the world and are happy to help with product details and sizing before you place an order.</p><a class="btn-outline" href="#contact">Talk to our team</a></div>
-    </div></div>
-
-    <section id="size-guide">
-      <div class="section-head"><div class="eyebrow">Your fit matters</div><h2>Inclusive Sizing</h2><p>Our stated size range runs from 3XS to 7XL. Please share your measurements so we can help you choose the most suitable size for your selected style.</p></div>
-      <div class="size-panel"><div class="eyebrow">Available size range</div><div class="sizes"><span>3XS</span><span>2XS</span><span>XS</span><span>S</span><span>M</span><span>L</span><span>XL</span><span>2XL</span><span>3XL</span><span>4XL</span><span>5XL</span><span>6XL</span><span>7XL</span></div><a class="btn" href="https://wa.me/923251480728?text=Hello%20CORSETWEAR%2C%20please%20help%20me%20choose%20my%20corset%20size.">Get sizing help</a></div>
-    </section>
-
-    <section id="contact"><div class="contact"><div class="eyebrow">Let's find your corset</div><h2>Ready to make it yours?</h2><p>Message us with the style you love, your preferred size and delivery country.<br>We'll help you with availability, pricing and the next steps.</p><a class="btn" href="https://wa.me/923251480728?text=Hello%20CORSETWEAR%2C%20I%27m%20interested%20in%20placing%20an%20order.">Order via WhatsApp</a></div></section>
-  </main>
-
-  <footer><div class="footer-logo">CORSETWEAR</div><div>Luxury corset fashion · Worldwide enquiries</div><div>© <span id="year"></span> CORSETWEAR. All rights reserved.</div></footer>
-  <a class="wa" href="https://wa.me/923251480728?text=Hello%20CORSETWEAR%2C%20I%20have%20a%20question.">WhatsApp Us</a>
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-    function order(product){const msg=`Hello CORSETWEAR, I'm interested in ordering: ${product}. Please share the price, availability and delivery details.`;window.open('https://wa.me/923251480728?text='+encodeURIComponent(msg),'_blank');}
-  </script>
+<div class="announcement">Worldwide order enquiries · Sizes from 3XS to 7XL</div>
+<header><nav class="nav">
+<a class="logo" href="#">CORSETWEAR</a>
+<div class="navlinks" id="navlinks"><a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#size-guide">Size Guide</a><a href="#about">Our Story</a><a href="#contact">Contact</a></div>
+<a class="btn nav-cta" href="#shop">Explore Collection</a>
+<button class="menu" onclick="document.getElementById('navlinks').classList.toggle('open')">Menu</button>
+</nav></header>
+<main>
+<div class="hero">
+<div><div class="eyebrow">Confidence, beautifully shaped</div><h1>Define your<br><em>own silhouette.</em></h1>
+<p>Discover statement corsets designed to make every moment feel extraordinary. Explore timeless shapes, distinctive details and styles made to express you.</p>
+<div class="hero-actions"><a class="btn" href="#shop">Shop the collection</a><a class="btn-outline" href="#about">Discover Corsetwear</a></div></div>
+<div class="hero-art"><img src="m44c_2.jpg" alt="Featured CORSETWEAR corset" onerror="this.style.display='none'"><div class="hero-stamp">The art of the corset</div></div>
+</div>
+<div class="trust"><div><strong>Made to make a statement</strong><span>Distinctive styles and details</span></div><div><strong>Inclusive size range</strong><span>From 3XS to 7XL</span></div><div><strong>Personal order support</strong><span>Talk to us before you order</span></div></div>
+<section id="shop"><div class="section-head"><div class="eyebrow">The edit</div><h2>Featured Corsets</h2><p>Find a style that feels unmistakably yours.</p></div>
+<div class="products" id="products">
+<article class="product"><div class="product-photo"><span class="product-tag">Featured style</span><img src="m44c_2.jpg" alt="M44C White Overbust Corset" onerror="this.src='images/m44c_2.jpg'"></div><div class="product-info"><h3>M44C · White Overbust</h3><p>A clean, elegant overbust style with a timeless look. Ask us about availability, measurements and colour options.</p><div class="product-bottom"><span class="price">Price on enquiry</span><button class="small-btn" onclick="order('M44C White Overbust Corset')">Enquire to order</button></div></div></article>
+<article class="product"><div class="product-photo"><span class="product-tag">Statement style</span><img src="c104l_2.jpg" alt="C104L Gold Spiked Overbust Corset" onerror="this.src='images/c104l_2.jpg'"></div><div class="product-info"><h3>C104L · Gold Spiked</h3><p>A bold statement corset with striking details. Contact us for current availability, sizing and order details.</p><div class="product-bottom"><span class="price">Price on enquiry</span><button class="small-btn" onclick="order('C104L Gold Spiked Overbust Corset')">Enquire to order</button></div></div></article>
+</div></section>
+<section id="collections"><div class="section-head"><div class="eyebrow">Find your look</div><h2>Explore the Collections</h2><p>Discover a world of shapes, textures and statement-making styles.</p></div><div class="categories"><a class="category" href="#shop"><span>01 / Shape</span><h3>Overbust Corsets</h3></a><a class="category" href="#shop"><span>02 / Style</span><h3>Underbust Corsets</h3></a><a class="category" href="#shop"><span>03 / Statement</span><h3>Fashion & Special Styles</h3></a></div></section>
+<div class="story" id="about"><div class="story-inner"><div><div class="eyebrow">The Corsetwear point of view</div><h2>Wear your confidence.</h2></div><div><p>CORSETWEAR is all about expressive style, thoughtful details and finding a corset that feels right for you. We welcome enquiries from customers around the world and are happy to help with product details and sizing before you place an order.</p><a class="btn-outline" href="#contact">Talk to our team</a></div></div></div>
+<section id="size-guide"><div class="section-head"><div class="eyebrow">Your fit matters</div><h2>Inclusive Sizing</h2><p>Our stated size range runs from 3XS to 7XL. Please share your measurements so we can help you choose the most suitable size.</p></div><div class="size-panel"><div class="eyebrow">Available size range</div><div class="sizes"><span>3XS</span><span>2XS</span><span>XS</span><span>S</span><span>M</span><span>L</span><span>XL</span><span>2XL</span><span>3XL</span><span>4XL</span><span>5XL</span><span>6XL</span><span>7XL</span></div><a class="btn" href="https://wa.me/923251480728?text=Hello%20CORSETWEAR%2C%20please%20help%20me%20choose%20my%20corset%20size.">Get sizing help</a></div></section>
+<section id="contact"><div class="contact"><div class="eyebrow">Let's find your corset</div><h2>Ready to make it yours?</h2><p>Message us with the style you love, your preferred size and delivery country.<br>We'll help you with availability, pricing and the next steps.</p><a class="btn" href="https://wa.me/923251480728?text=Hello%20CORSETWEAR%2C%20I%27m%20interested%20in%20placing%20an%20order.">Order via WhatsApp</a></div></section>
+</main>
+<footer><div class="footer-logo">CORSETWEAR</div><div>Luxury corset fashion · Worldwide enquiries</div><div>© <span id="year"></span> CORSETWEAR. All rights reserved.</div></footer>
+<a class="wa" href="https://wa.me/923251480728?text=Hello%20CORSETWEAR%2C%20I%20have%20a%20question.">WhatsApp Us</a>
+<a class="admin-link" href="#admin" onclick="document.getElementById('admin-panel').style.display='block'">Store Admin</a>
+<div class="admin-panel" id="admin-panel">
+<h2>Store Admin</h2><p class="admin-status" id="admin-status">Sign in with your administrator email and password.</p>
+<div id="login-box"><label>ADMIN EMAIL</label><input id="admin-email" type="email" placeholder="Admin email"><label>PASSWORD</label><input id="admin-password" type="password" placeholder="Password"><div class="admin-actions"><button class="btn" onclick="adminLogin()">Sign in</button></div></div>
+<div id="manager" style="display:none">
+<div class="admin-grid"><div><label>PRODUCT NAME</label><input id="p-name" placeholder="Red Satin Overbust Corset"></div><div><label>PRICE</label><input id="p-price" placeholder="$89.99 or Price on enquiry"></div><div><label>IMAGE PATH OR URL</label><input id="p-image" placeholder="images/red-corset.jpg"></div><div><label>PRODUCT TAG</label><input id="p-tag" placeholder="New arrival"></div></div>
+<label>DESCRIPTION</label><textarea id="p-description" placeholder="Product details, material, style and fit"></textarea>
+<div class="admin-actions"><button class="btn" onclick="saveProduct()">Save product</button><button class="btn-outline" onclick="clearProductForm()">Clear form</button><button class="btn-outline" onclick="adminLogout()">Sign out</button></div><div id="admin-list"></div>
+</div></div>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+function order(product){const msg="Hello CORSETWEAR, I'm interested in ordering: "+product+". Please share the price, availability and delivery details.";window.open('https://wa.me/923251480728?text='+encodeURIComponent(msg),'_blank');}
+const firebaseConfig={apiKey:"AIzaSyBTnQVGnf1zECi9yLpqpu15OK9sRAPaPy8",authDomain:"corsetwear-store.firebaseapp.com",projectId:"corsetwear-store",storageBucket:"corsetwear-store.firebasestorage.app",messagingSenderId:"265444607821",appId:"1:265444607821:web:dae0655d666deb24131904",measurementId:"G-5THREJB5YC"};
+let db,auth,editingId=null;
+try{firebase.initializeApp(firebaseConfig);auth=firebase.auth();db=firebase.firestore();
+db.collection('products').orderBy('createdAt','desc').onSnapshot(s=>{if(!s.empty)renderProducts(s.docs.map(d=>({id:d.id,...d.data()})));},e=>console.warn('Firestore products not loaded:',e.message));
+auth.onAuthStateChanged(u=>{document.getElementById('login-box').style.display=u?'none':'block';document.getElementById('manager').style.display=u?'block':'none';document.getElementById('admin-status').textContent=u?'Signed in. Manage your products below.':'Sign in with your administrator email and password.';if(u)loadAdminProducts();});
+}catch(e){document.getElementById('admin-status').textContent='Firebase could not start. Check your Firebase project configuration.';console.error(e);}
+function renderProducts(items){const root=document.getElementById('products');root.innerHTML='';items.forEach(p=>{const a=document.createElement('article');a.className='product';const ph=document.createElement('div');ph.className='product-photo';if(p.tag){const t=document.createElement('span');t.className='product-tag';t.textContent=p.tag;ph.appendChild(t);}const im=document.createElement('img');im.src=p.image||'';im.alt=p.name||'Corset';im.onerror=()=>im.style.display='none';ph.appendChild(im);const info=document.createElement('div');info.className='product-info';const h=document.createElement('h3');h.textContent=p.name||'Corset';const d=document.createElement('p');d.textContent=p.description||'Contact us for details and sizing.';const b=document.createElement('div');b.className='product-bottom';const pr=document.createElement('span');pr.className='price';pr.textContent=p.price||'Price on enquiry';const btn=document.createElement('button');btn.className='small-btn';btn.textContent='Enquire to order';btn.onclick=()=>order(p.name||'Corset');b.append(pr,btn);info.append(h,d,b);a.append(ph,info);root.appendChild(a);});}
+async function adminLogin(){try{await auth.signInWithEmailAndPassword(document.getElementById('admin-email').value.trim(),document.getElementById('admin-password').value);}catch(e){document.getElementById('admin-status').textContent='Login failed: '+e.message;}}
+async function adminLogout(){await auth.signOut();}
+function clearProductForm(){editingId=null;['p-name','p-price','p-image','p-tag','p-description'].forEach(id=>document.getElementById(id).value='');}
+async function saveProduct(){if(!auth.currentUser)return;const name=document.getElementById('p-name').value.trim();if(!name){document.getElementById('admin-status').textContent='Please enter a product name.';return;}const data={name,price:document.getElementById('p-price').value.trim()||'Price on enquiry',image:document.getElementById('p-image').value.trim(),tag:document.getElementById('p-tag').value.trim(),description:document.getElementById('p-description').value.trim(),updatedAt:firebase.firestore.FieldValue.serverTimestamp()};try{if(editingId)await db.collection('products').doc(editingId).update(data);else{data.createdAt=firebase.firestore.FieldValue.serverTimestamp();await db.collection('products').add(data);}clearProductForm();document.getElementById('admin-status').textContent='Product saved.';loadAdminProducts();}catch(e){document.getElementById('admin-status').textContent='Save failed: '+e.message+'. Check Firestore rules.';}}
+async function loadAdminProducts(){if(!auth.currentUser)return;try{const s=await db.collection('products').orderBy('createdAt','desc').get(),root=document.getElementById('admin-list');root.innerHTML='';s.forEach(doc=>{const p=doc.data(),row=document.createElement('div');row.className='admin-row';const title=document.createElement('span');title.textContent=p.name||'Product';const edit=document.createElement('button');edit.className='small-btn';edit.textContent='Edit';edit.onclick=()=>{editingId=doc.id;document.getElementById('p-name').value=p.name||'';document.getElementById('p-price').value=p.price||'';document.getElementById('p-image').value=p.image||'';document.getElementById('p-tag').value=p.tag||'';document.getElementById('p-description').value=p.description||'';};const del=document.createElement('button');del.className='small-btn';del.textContent='Delete';del.onclick=async()=>{if(confirm('Delete '+(p.name||'this product')+'?')){try{await db.collection('products').doc(doc.id).delete();loadAdminProducts();}catch(e){document.getElementById('admin-status').textContent='Delete failed: '+e.message;}}};const actions=document.createElement('span');actions.append(edit,del);row.append(title,actions);root.appendChild(row);});}catch(e){document.getElementById('admin-status').textContent='Could not load products: '+e.message;}}
+</script>
 </body>
 </html>
